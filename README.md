@@ -1,4 +1,4 @@
-# AdventureWorks Business Intelligence Dashboard (Power BI)
+# Adventure Works Business Intelligence Dashboard (Power BI)
 
 ## Project Overview
 This project was completed as part of a Business Intelligence Analyst role simulation at AdventureWorks, a global manufacturing company producing cycling equipment and accessories.
